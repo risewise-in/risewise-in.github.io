@@ -1,0 +1,6 @@
+# Temporary catch-all for the first month: any path the old TagMango page used to
+# answer is served this one redirect page (200, not a 404), which sends the visitor
+# straight to the front page and corrects the address bar.
+# Netlify drops a 302 catch-all pointed at "/" as a loop, so this is the shape that
+# actually works here. Real files still win, so no live page is affected.
+/*  /go-home.html  200
